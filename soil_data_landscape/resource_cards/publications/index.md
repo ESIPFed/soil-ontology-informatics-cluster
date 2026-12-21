@@ -17,3 +17,6 @@ For a publication without a DOI, use any stable URL for `resource`, such as a pu
 agency landing page. Don't use bare DOIs without the "https://doi.org/" prefix.
 
 ## Cards
+
+* [ELM](../semantics/ELM.md) Bahauddin, D et al. Best Practices for Dataset Metadata in Ecological Metadata Language (EML). 2019
+* [NCSS-SCD_DCS](NCSS-SCD_DCS.md) National Cooperative Soil Survey Soil Characterization Database (NCSS-SCD) Data Content Standard
