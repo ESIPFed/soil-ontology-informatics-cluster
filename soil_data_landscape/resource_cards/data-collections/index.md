@@ -10,3 +10,7 @@ Cross-link `# Hosting Organizations` to [organization cards](../organizations/),
 [publication cards](../publications/) where one exists.
 
 ## Cards
+
+  - [ISCN_DB](ISCN_DB.md) International Soil Carbon Network version 3 Database (ISCN3)
+  - [NCSS_SCD](NCSS_SCD.md) National Cooperative Soil Survey, Soil Characterization Database
+  - [EDI](EDI.md) Environmental Data Initiative (repository)
